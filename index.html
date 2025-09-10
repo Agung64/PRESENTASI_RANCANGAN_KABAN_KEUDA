@@ -1,0 +1,467 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Presentasi Proyek Perubahan: KEUDA KEREN</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;800&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f0f4f8;
+            color: #1e293b;
+        }
+        .slide {
+            display: none;
+            opacity: 0;
+            transition: opacity 0.7s ease-in-out;
+        }
+        .slide.active {
+            display: flex;
+            opacity: 1;
+        }
+        .slide-content {
+            animation: fadeIn 1s ease-in-out;
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        .gradient-bg {
+            background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+        }
+        .card {
+            background: white;
+            border-radius: 1rem;
+            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+        }
+        .nav-button {
+            transition: background-color 0.3s, transform 0.3s;
+        }
+        .nav-button:hover {
+            transform: scale(1.1);
+        }
+        /* Penambahan class untuk background slide 1 */
+        .slide-1-bg {
+            background-image: url('uploaded:cover.jpg-89c4c020-0c96-461f-b27d-ca9791eb2066');
+        }
+    </style>
+</head>
+<body class="flex flex-col items-center justify-center min-h-screen p-4">
+
+    <!-- Kontainer utama presentasi -->
+    <div id="presentation-container" class="w-full max-w-5xl aspect-[16/9] bg-white rounded-2xl shadow-2xl overflow-hidden relative flex flex-col">
+        
+        <!-- Kontainer untuk semua slide -->
+        <div id="slides-container" class="flex-grow w-full h-full relative">
+
+            <!-- Slide 1: Judul -->
+            <div class="slide active w-full h-full bg-cover bg-center slide-1-bg">
+                <div class="w-full h-full flex flex-col justify-center items-center p-8 text-white bg-black bg-opacity-50">
+                    <div class="slide-content text-center">
+                        <span class="text-xl md:text-2xl font-light text-slate-300">Rancangan Proyek Perubahan</span>
+                        <h1 class="text-4xl md:text-6xl font-extrabold my-4 text-transparent bg-clip-text bg-gradient-to-r from-cyan-400 to-blue-600">KEUDA KEREN</h1>
+                        <p class="text-xl md:text-2xl font-medium text-slate-200">Transformasi Pengelolaan Keuangan Daerah yang Kreatif, Responsif, dan Efisien</p>
+                        <div class="mt-12 border-t border-slate-600 pt-6">
+                            <p class="text-lg font-semibold">Benhard Menoh</p>
+                            <p class="text-md text-slate-400">Kepala Badan Keuangan Daerah Provinsi NTT</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Slide 2: Deskripsi Proyek -->
+            <div class="slide w-full h-full flex-col justify-center items-center p-12 bg-slate-50">
+                <div class="slide-content w-full max-w-4xl text-center">
+                    <h2 class="text-3xl font-bold text-slate-800 mb-6">Apa itu KEUDA KEREN?</h2>
+                    <p class="text-lg text-slate-600 leading-relaxed">
+                        Sebuah inisiatif strategis untuk mentransformasi tata kelola keuangan di Provinsi NTT. Ini adalah gerakan perubahan budaya kerja, beralih dari pola pikir <b class="text-red-600">"menghabiskan anggaran"</b> menjadi <b class="text-green-600">"menciptakan nilai"</b> bagi kesejahteraan masyarakat.
+                    </p>
+                     <div class="mt-8">
+                        <span class="text-lg font-semibold italic text-slate-700 px-6 py-3 bg-cyan-100 rounded-full">"Anggaran Daerah Cerdas, Rakyat Sejahtera. Kinerja Optimal."</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Slide 3: Tiga Pilar Utama -->
+            <div class="slide w-full h-full flex-col justify-center items-center p-12 bg-slate-50">
+                <div class="slide-content w-full text-center">
+                    <h2 class="text-3xl font-bold text-slate-800 mb-10">Tiga Pilar Utama KEUDA KEREN</h2>
+                    <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                        <div class="card p-6 text-center">
+                            <div class="flex justify-center mb-4">
+                                <svg xmlns="http://www.w3.org/2000/svg" class="h-12 w-12 text-cyan-500" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z" /></svg>
+                            </div>
+                            <h3 class="text-xl font-bold mb-2 text-slate-800">Kreatif</h3>
+                            <p class="text-slate-600">Mencari sumber PAD baru yang inovatif dan merancang belanja berdampak signifikan.</p>
+                        </div>
+                        <div class="card p-6 text-center">
+                           <div class="flex justify-center mb-4">
+                               <svg xmlns="http://www.w3.org/2000/svg" class="h-12 w-12 text-cyan-500" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z" /></svg>
+                           </div>
+                            <h3 class="text-xl font-bold mb-2 text-slate-800">Responsif</h3>
+                            <p class="text-slate-600">Menyajikan data keuangan yang cepat dan akurat untuk keputusan berbasis bukti.</p>
+                        </div>
+                        <div class="card p-6 text-center">
+                             <div class="flex justify-center mb-4">
+                                <svg xmlns="http://www.w3.org/2000/svg" class="h-12 w-12 text-cyan-500" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" /></svg>
+                            </div>
+                            <h3 class="text-xl font-bold mb-2 text-slate-800">Efisien</h3>
+                            <p class="text-slate-600">Memastikan setiap rupiah memberikan nilai tambah maksimal bagi masyarakat.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Slide 4: Latar Belakang & Masalah -->
+            <div class="slide w-full h-full flex-col justify-center items-center p-12 bg-slate-50">
+                 <div class="slide-content w-full max-w-4xl flex items-center gap-8">
+                     <div class="w-1/3 text-center">
+                         <svg xmlns="http://www.w3.org/2000/svg" class="h-32 w-32 text-red-500 mx-auto" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M18.364 18.364A9 9 0 005.636 5.636m12.728 12.728A9 9 0 015.636 5.636m12.728 12.728L5.636 5.636" /></svg>
+                     </div>
+                     <div class="w-2/3">
+                        <h2 class="text-3xl font-bold text-slate-800 mb-4">Latar Belakang & Masalah Strategis</h2>
+                        <p class="text-lg text-slate-600 mb-4">Ketergantungan tinggi pada dana transfer pusat dan rendahnya literasi publik menghambat pembangunan.</p>
+                        <div class="p-4 bg-red-100 border-l-4 border-red-500 rounded-r-lg">
+                           <p class="font-semibold text-red-800">Masalah Utama: "Belanja Daerah yang Belum Pro-Efisiensi dan Belum Pro Perubahan."</p>
+                        </div>
+                     </div>
+                 </div>
+            </div>
+
+            <!-- Slide 5: Solusi Berbasis Analisis Fishbone (sebelumnya slide 7) -->
+            <div class="slide w-full h-full flex-col justify-center items-center p-12 bg-slate-50">
+                <div class="slide-content w-full max-w-4xl">
+                    <h2 class="text-3xl font-bold text-slate-800 mb-8 text-center">Solusi dari Akar Masalah (Analisis Fishbone)</h2>
+                    <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                        <div class="card p-5">
+                            <p class="text-sm font-semibold text-red-600">Akar Masalah (Metode):</p>
+                            <p class="text-slate-700 mb-3">Struktur belanja kaku & perencanaan incremental.</p>
+                            <hr class="my-2 border-cyan-200">
+                            <p class="text-sm font-semibold text-green-600">Solusi Jangka Pendek:</p>
+                            <p class="text-slate-800"><b>Spending Review Awal</b> & <b>Perancangan Standar Biaya (SSH/ASB)</b> untuk efisiensi dari hulu.</p>
+                        </div>
+                        <div class="card p-5">
+                            <p class="text-sm font-semibold text-red-600">Akar Masalah (Manpower):</p>
+                            <p class="text-slate-700 mb-3">Ego-sektoral antar lembaga & kapasitas aparatur terbatas.</p>
+                            <hr class="my-2 border-cyan-200">
+                            <p class="text-sm font-semibold text-green-600">Solusi Jangka Pendek:</p>
+                            <p class="text-slate-800"><b>Pembentukan Tim Efektif Lintas Sektor</b> untuk membangun komitmen & kolaborasi.</p>
+                        </div>
+                        <div class="card p-5">
+                             <p class="text-sm font-semibold text-red-600">Akar Masalah (Sistem):</p>
+                            <p class="text-slate-700 mb-3">Sistem belum terintegrasi & data tidak transparan.</p>
+                            <hr class="my-2 border-cyan-200">
+                            <p class="text-sm font-semibold text-green-600">Solusi Jangka Pendek:</p>
+                            <p class="text-slate-800"><b>Pengembangan Prototipe Dashboard</b> untuk menyajikan data yang mudah dipahami.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Slide 6: Analisis SWOT (sebelumnya slide 8) -->
+            <div class="slide w-full h-full flex-col justify-center items-center p-12 bg-slate-50">
+                 <div class="slide-content w-full max-w-4xl">
+                     <h2 class="text-3xl font-bold text-slate-800 mb-8 text-center">Analisis SWOT</h2>
+                     <div class="grid grid-cols-2 grid-rows-2 gap-6 text-sm">
+                         <div class="card p-4 bg-green-50 border border-green-200">
+                            <h3 class="font-bold text-green-800">Strengths (Kekuatan)</h3>
+                            <p class="text-green-700">Mandat hukum jelas, komitmen pimpinan, ketersediaan data.</p>
+                         </div>
+                         <div class="card p-4 bg-red-50 border border-red-200">
+                            <h3 class="font-bold text-red-800">Weaknesses (Kelemahan)</h3>
+                            <p class="text-red-700">Struktur belanja kaku, kapasitas SDM belum merata, sistem terfragmentasi.</p>
+                         </div>
+                          <div class="card p-4 bg-blue-50 border border-blue-200">
+                            <h3 class="font-bold text-blue-800">Opportunities (Peluang)</h3>
+                            <p class="text-blue-700">Regulasi baru, teknologi digital, potensi kolaborasi.</p>
+                         </div>
+                          <div class="card p-4 bg-yellow-50 border border-yellow-200">
+                            <h3 class="font-bold text-yellow-800">Threats (Ancaman)</h3>
+                            <p class="text-yellow-700">Resistensi internal, fluktuasi dana transfer, kondisi ekonomi makro.</p>
+                         </div>
+                     </div>
+                 </div>
+            </div>
+
+            <!-- Slide 7: Aplikasi SWOT dalam Strategi (sebelumnya slide 9) -->
+            <div class="slide w-full h-full flex-col justify-center items-center p-12 bg-slate-50">
+                 <div class="slide-content w-full max-w-4xl">
+                     <h2 class="text-3xl font-bold text-slate-800 mb-8 text-center">Aplikasi SWOT dalam Strategi Inovatif</h2>
+                     <div class="grid grid-cols-2 grid-rows-2 gap-6 text-sm">
+                         <div class="card p-4 bg-blue-50 border border-blue-200">
+                            <h3 class="font-bold text-blue-800">Strategi S-O (Kekuatan-Peluang)</h3>
+                            <p class="text-blue-700 mt-2"><b>Memanfaatkan</b> komitmen pimpinan dan ketersediaan data (S) untuk membangun dashboard keuangan berbasis teknologi digital (O) sebagai wujud transparansi.</p>
+                            <p class="font-bold text-right text-blue-800 mt-2">→ Pilar 2</p>
+                         </div>
+                         <div class="card p-4 bg-green-50 border border-green-200">
+                            <h3 class="font-bold text-green-800">Strategi S-T (Kekuatan-Ancaman)</h3>
+                            <p class="text-green-700 mt-2"><b>Menggunakan</b> mandat hukum yang kuat (S) untuk menerapkan <i>spending review</i> sistematis dan menghadapi potensi resistensi internal (T).</p>
+                            <p class="font-bold text-right text-green-800 mt-2">→ Pilar 1</p>
+                         </div>
+                          <div class="card p-4 bg-yellow-50 border border-yellow-200">
+                            <h3 class="font-bold text-yellow-800">Strategi W-O (Kelemahan-Peluang)</h3>
+                            <p class="text-yellow-700 mt-2"><b>Mengadopsi</b> teknologi dan kolaborasi (O) untuk memperbaiki sistem yang terfragmentasi dan meningkatkan kapasitas SDM yang belum merata (W).</p>
+                            <p class="font-bold text-right text-yellow-800 mt-2">→ Pilar 1 & 2</p>
+                         </div>
+                          <div class="card p-4 bg-red-50 border border-red-200">
+                            <h3 class="font-bold text-red-800">Strategi W-T (Kelemahan-Ancaman)</h3>
+                            <p class="text-red-700 mt-2"><b>Meminimalkan</b> dampak ketergantungan fiskal (W) dan ketidakpastian transfer (T) dengan menerapkan efisiensi belanja secara proaktif.</p>
+                            <p class="font-bold text-right text-red-800 mt-2">→ Pilar 1</p>
+                         </div>
+                     </div>
+                 </div>
+            </div>
+            
+            <!-- Slide 8: Strategi Pilar 1 (sebelumnya slide 10) -->
+            <div class="slide w-full h-full flex-col justify-center items-center p-12 gradient-bg text-white">
+                <div class="slide-content w-full max-w-4xl">
+                    <h2 class="text-3xl font-bold mb-2">Strategi & Terobosan Inovatif</h2>
+                    <p class="text-cyan-400 font-semibold text-xl mb-6">Pilar 1: Reformasi Tata Kelola Belanja (Mesin Internal Efisiensi)</p>
+                    <ul class="space-y-3 text-lg text-slate-300">
+                        <li><b class="text-white">Spending Review Sistematis:</b> "Berburu pemborosan" untuk menghasilkan penghematan riil.</li>
+                        <li><b class="text-white">SSH & ASB Dinamis:</b> Mencegah mark-up anggaran sejak tahap perencanaan.</li>
+                        <li><b class="text-white">Manajemen SILPA Proaktif:</b> Mengubah potensi pemborosan menjadi belanja produktif.</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Slide 9: Strategi Pilar 2 (sebelumnya slide 11) -->
+             <div class="slide w-full h-full flex-col justify-center items-center p-12 gradient-bg text-white">
+                <div class="slide-content w-full max-w-4xl">
+                    <h2 class="text-3xl font-bold mb-2">Strategi & Terobosan Inovatif</h2>
+                    <p class="text-cyan-400 font-semibold text-xl mb-6">Pilar 2: Ekosistem Keuangan Digital (Pendorong Eksternal Efisiensi)</p>
+                     <ul class="space-y-3 text-lg text-slate-300">
+                        <li><b class="text-white">Dashboard Keuangan:</b> Alat deteksi dini inefisiensi untuk pimpinan dan publik.</li>
+                        <li><b class="text-white">Literasi Fiskal Publik:</b> Menciptakan tekanan positif dari publik sebagai pengawas eksternal.</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Slide 10: Tujuan Jangka Pendek (sebelumnya slide 5) -->
+            <div class="slide w-full h-full flex-col justify-center items-center p-12 bg-slate-50">
+                <div class="slide-content w-full max-w-4xl">
+                     <h2 class="text-3xl font-bold text-slate-800 mb-8 text-center">Tujuan Jangka Pendek (2 Bulan)</h2>
+                    <ul class="space-y-4 text-lg">
+                        <li class="flex items-start card p-4">
+                            <span class="text-cyan-500 font-bold mr-4">✓</span>
+                            <span class="text-slate-700">Terbentuknya <b>Tim Efektif Lintas Sektor</b> sebagai landasan kerja bersama.</span>
+                        </li>
+                        <li class="flex items-start card p-4">
+                           <span class="text-cyan-500 font-bold mr-4">✓</span>
+                           <span class="text-slate-700">Teridentifikasinya <b>potensi efisiensi anggaran</b> melalui <i>spending review</i> pada 3 OPD Percontohan (Dinas P & K, Dinas Kesehatan, dan DLHK).</span>
+                        </li>
+                        <li class="flex items-start card p-4">
+                            <span class="text-cyan-500 font-bold mr-4">✓</span>
+                            <span class="text-slate-700">Terbangunnya <b>prototipe Dashboard Keuangan Daerah</b> sebagai wujud awal transparansi.</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Slide 11: Tujuan Jangka Menengah & Panjang (sebelumnya slide 6) -->
+            <div class="slide w-full h-full flex-col justify-center items-center p-12 gradient-bg text-white">
+                 <div class="slide-content w-full max-w-4xl text-center">
+                    <h2 class="text-3xl font-bold mb-8">Tujuan Jangka Menengah & Panjang</h2>
+                    <div class="flex flex-col md:flex-row gap-8">
+                        <div class="md:w-1/2 bg-slate-800/50 p-6 rounded-lg">
+                            <h3 class="text-xl font-bold mb-3 text-cyan-400">Jangka Menengah (Hingga 1 Tahun)</h3>
+                            <ul class="text-left space-y-2 text-slate-300">
+                                <li>› Efisiensi anggaran min. 5%</li>
+                                <li>› Dashboard Keuangan diakses publik</li>
+                                <li>› Modul edukasi "Bedah APBD"</li>
+                            </ul>
+                        </div>
+                        <div class="md:w-1/2 bg-slate-800/50 p-6 rounded-lg">
+                            <h3 class="text-xl font-bold mb-3 text-cyan-400">Jangka Panjang (Hingga 2 Tahun)</h3>
+                             <ul class="text-left space-y-2 text-slate-300">
+                                <li>› 100% OPD terapkan <i>result-based budgeting</i></li>
+                                <li>› Rasio kemandirian keuangan naik 10%</li>
+                                <li>› Terbitnya Pergub Efisiensi Belanja</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Slide 12: Milestones Jangka Pendek -->
+            <div class="slide w-full h-full flex-col justify-center items-center p-12 bg-slate-50">
+                 <div class="slide-content w-full max-w-4xl">
+                    <h2 class="text-3xl font-bold text-slate-800 mb-8 text-center">Milestones Jangka Pendek</h2>
+                    <div class="relative w-full">
+                        <!-- Garis Timeline -->
+                        <div class="absolute left-1/2 h-full w-0.5 bg-cyan-300"></div>
+                        <!-- Items -->
+                        <div class="relative flex flex-col gap-8">
+                           <div class="flex w-full items-center">
+                               <div class="w-1/2 pr-8 text-right"><div class="p-3 bg-white rounded-lg shadow-md"><b>Minggu 1:</b> Pembentukan & Legalisasi Tim</div></div>
+                               <div class="absolute left-1/2 -ml-3 z-10 w-6 h-6 bg-cyan-500 rounded-full border-4 border-white"></div>
+                           </div>
+                           <div class="flex w-full items-center">
+                               <div class="w-1/2"></div>
+                               <div class="w-1/2 pl-8 text-left"><div class="p-3 bg-white rounded-lg shadow-md"><b>Minggu 2-4:</b> Pelaksanaan Spending Review Awal</div></div>
+                               <div class="absolute left-1/2 -ml-3 z-10 w-6 h-6 bg-cyan-500 rounded-full border-4 border-white"></div>
+                           </div>
+                           <div class="flex w-full items-center">
+                               <div class="w-1/2 pr-8 text-right"><div class="p-3 bg-white rounded-lg shadow-md"><b>Minggu 3-5:</b> Perancangan Standar Biaya (SSH & ASB)</div></div>
+                               <div class="absolute left-1/2 -ml-3 z-10 w-6 h-6 bg-cyan-500 rounded-full border-4 border-white"></div>
+                           </div>
+                            <div class="flex w-full items-center">
+                               <div class="w-1/2"></div>
+                               <div class="w-1/2 pl-8 text-left"><div class="p-3 bg-white rounded-lg shadow-md"><b>Minggu 6-8:</b> Uji Coba Integrasi Data Dashboard</div></div>
+                               <div class="absolute left-1/2 -ml-3 z-10 w-6 h-6 bg-cyan-500 rounded-full border-4 border-white"></div>
+                           </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Slide 13: Strategi Marketing -->
+            <div class="slide w-full h-full flex-col justify-center items-center p-12 bg-slate-50">
+                <div class="slide-content w-full max-w-4xl">
+                     <h2 class="text-3xl font-bold text-slate-800 mb-8 text-center">Strategi Marketing & Dukungan</h2>
+                    <p class="text-lg text-slate-600 text-center mb-6">Menggunakan pendekatan Pentahelix untuk memastikan gagasan diterima dan didukung oleh seluruh pemangku kepentingan.</p>
+                     <div class="grid grid-cols-5 gap-4 text-center text-sm">
+                         <div class="p-3 bg-cyan-100 rounded-lg text-cyan-800 flex flex-col justify-center">
+                            <span class="font-bold">Pemerintah</span>
+                            <span class="block text-xs mt-1 italic">Champion & Enabler</span>
+                         </div>
+                         <div class="p-3 bg-cyan-100 rounded-lg text-cyan-800 flex flex-col justify-center">
+                            <span class="font-bold">Masyarakat</span>
+                            <span class="block text-xs mt-1 italic">Social Control & Beneficiary</span>
+                         </div>
+                         <div class="p-3 bg-cyan-100 rounded-lg text-cyan-800 flex flex-col justify-center">
+                            <span class="font-bold">Akademisi & Bisnis</span>
+                            <span class="block text-xs mt-1 italic">Accelerator & Innovator</span>
+                        </div>
+                         <div class="p-3 bg-cyan-100 rounded-lg text-cyan-800 flex flex-col justify-center">
+                            <span class="font-bold">Legislatif</span>
+                            <span class="block text-xs mt-1 italic">Pengawas & Pendukung</span>
+                        </div>
+                         <div class="p-3 bg-cyan-100 rounded-lg text-cyan-800 flex flex-col justify-center">
+                            <span class="font-bold">Media</span>
+                            <span class="block text-xs mt-1 italic">Penyebar Informasi</span>
+                        </div>
+                     </div>
+                </div>
+            </div>
+
+            <!-- Slide 14: Rencana Pengembangan Kompetensi -->
+            <div class="slide w-full h-full flex-col justify-center items-center p-12 bg-slate-50">
+                <div class="slide-content w-full max-w-4xl text-center">
+                    <h2 class="text-3xl font-bold text-slate-800 mb-10">Rencana Pengembangan Kompetensi (Bangkom)</h2>
+                    <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                        <div class="card p-6">
+                            <h3 class="font-bold text-lg text-cyan-700 mb-2">Aparatur BKD</h3>
+                            <p class="text-slate-600 text-sm">
+                                Penguasaan manajemen keuangan modern, teknik spending review, akuntabilitas, dan transparansi APBD.
+                            </p>
+                            <div class="mt-4 text-xs text-slate-500">
+                                <b>Metode:</b> Diklat, Coaching, Mentoring.
+                            </div>
+                        </div>
+                        <div class="card p-6">
+                            <h3 class="font-bold text-lg text-cyan-700 mb-2">Aparatur Perencanaan</h3>
+                            <p class="text-slate-600 text-sm">
+                                Analisis value for money, audit kinerja berbasis risiko, dan perencanaan penganggaran berbasis kinerja.
+                            </p>
+                             <div class="mt-4 text-xs text-slate-500">
+                                <b>Metode:</b> Pelatihan, FGD, Benchmarking.
+                            </div>
+                        </div>
+                        <div class="card p-6">
+                            <h3 class="font-bold text-lg text-cyan-700 mb-2">ASN Ekonomi & OPD Teknis</h3>
+                            <p class="text-slate-600 text-sm">
+                                Pemahaman ekonomi hijau, identifikasi potensi PAD baru, dan prinsip keberlanjutan fiskal.
+                            </p>
+                             <div class="mt-4 text-xs text-slate-500">
+                                <b>Metode:</b> Workshop, Studi Lapangan, Riset.
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Slide 15: Terima Kasih -->
+            <div class="slide w-full h-full flex-col justify-center items-center p-8 text-white gradient-bg">
+                <div class="slide-content text-center">
+                    <h2 class="text-5xl md:text-7xl font-extrabold text-transparent bg-clip-text bg-gradient-to-r from-cyan-400 to-blue-600">Terima Kasih</h2>
+                    <p class="mt-4 text-xl text-slate-300">"Anggaran Daerah Cerdas, Rakyat Sejahtera. Kinerja Optimal."</p>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- Navigasi -->
+        <div class="absolute bottom-0 left-0 right-0 p-4 bg-black bg-opacity-10 backdrop-blur-sm">
+            <div class="max-w-5xl mx-auto flex justify-between items-center">
+                <button id="prev-btn" class="nav-button bg-white bg-opacity-20 text-white rounded-full p-2 w-10 h-10 flex items-center justify-center shadow-lg">
+                    &#x25C0;
+                </button>
+                <div id="slide-counter" class="text-sm font-medium text-white">1 / 15</div>
+                <button id="next-btn" class="nav-button bg-white bg-opacity-20 text-white rounded-full p-2 w-10 h-10 flex items-center justify-center shadow-lg">
+                    &#x25B6;
+                </button>
+            </div>
+        </div>
+
+    </div>
+
+    <script>
+        // Logika presentasi
+        const slides = document.querySelectorAll('.slide');
+        const prevBtn = document.getElementById('prev-btn');
+        const nextBtn = document.getElementById('next-btn');
+        const slideCounter = document.getElementById('slide-counter');
+        
+        let currentSlide = 0;
+        const totalSlides = slides.length;
+
+        function showSlide(n) {
+            // Sembunyikan slide saat ini
+            slides[currentSlide].classList.remove('active');
+            
+            // Perbarui indeks slide
+            currentSlide = (n + totalSlides) % totalSlides;
+            
+            // Tampilkan slide baru
+            slides[currentSlide].classList.add('active');
+            
+            // Perbarui counter
+            slideCounter.textContent = `${currentSlide + 1} / ${totalSlides}`;
+            
+            // Atur visibilitas tombol navigasi
+            prevBtn.style.visibility = currentSlide === 0 ? 'hidden' : 'visible';
+            nextBtn.style.visibility = currentSlide === totalSlides - 1 ? 'hidden' : 'visible';
+        }
+
+        // Event listeners untuk tombol
+        nextBtn.addEventListener('click', () => {
+            showSlide(currentSlide + 1);
+        });
+
+        prevBtn.addEventListener('click', () => {
+            showSlide(currentSlide - 1);
+        });
+
+        // Event listener untuk keyboard
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'ArrowRight' && currentSlide < totalSlides - 1) {
+                showSlide(currentSlide + 1);
+            } else if (e.key === 'ArrowLeft' && currentSlide > 0) {
+                showSlide(currentSlide - 1);
+            }
+        });
+
+        // Tampilkan slide pertama saat halaman dimuat
+        showSlide(0);
+    </script>
+</body>
+</html>
+
